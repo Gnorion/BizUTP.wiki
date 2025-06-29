@@ -42,5 +42,5 @@ Dialogs can be defined in this manner:
 
 ![image](https://github.com/user-attachments/assets/8512a5fd-43a0-4970-a57f-7ba7c86257ee)
 
-...plus many more examples to be added
+...plus many more [examples](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables) to be added
 
