@@ -14,15 +14,33 @@ We can add a title to the table which specifies its type and its name:
 
 In particular for a decision table we can further divide the table into conditions (purple) and actions (green)
 
-![image](https://github.com/user-attachments/assets/b5776ba3-4288-48e7-b40b-1f7cf40e4fc6)
+![image](https://github.com/user-attachments/assets/dcc829d3-56bc-4c0b-8489-d105bed154b6)
 
 For an ontology we can define an entity in this form:
 
-![image](https://github.com/user-attachments/assets/a204ed5d-2603-4aa8-adda-bb6b2dcd71f2)
+![image](https://github.com/user-attachments/assets/7e194793-88c9-4f73-ab7f-ccb79d069fa5)
 
 We can add more columns to define additional properties of the attributes of the entity.
 
 An association between two entities can be represented in the following manner;
 
-![image](https://github.com/user-attachments/assets/120e7a96-b120-4c40-9bcd-ce71b5912db6)
+![image](https://github.com/user-attachments/assets/909f628e-13c8-4c1c-b4bd-02bad2cadcfa)
+
+Settings that control the behavior of the validation engine may be defined like this:
+
+![image](https://github.com/user-attachments/assets/606ee2a1-8206-44a1-9f26-9ef8f5c05732)
+
+Constraints on the values that variables may take can be define in this way:
+
+![image](https://github.com/user-attachments/assets/0525ffac-942e-4c45-a3a3-139392307217)
+
+Instances of entities may be defined like this:
+
+![image](https://github.com/user-attachments/assets/eb9e84d6-1cd5-4c46-8bbb-bc5c8075ba1e)
+
+Dialogs can be defined in this manner:
+
+![image](https://github.com/user-attachments/assets/8512a5fd-43a0-4970-a57f-7ba7c86257ee)
+
+
 
