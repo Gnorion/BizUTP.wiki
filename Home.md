@@ -16,8 +16,6 @@ In particular for a decision table we can further divide the table into conditio
 
 ![image](https://github.com/user-attachments/assets/dcc829d3-56bc-4c0b-8489-d105bed154b6)
 
-...plus many more examples to be added
-
 For an ontology we can define an entity in this form:
 
 ![image](https://github.com/user-attachments/assets/7e194793-88c9-4f73-ab7f-ccb79d069fa5)
@@ -44,5 +42,5 @@ Dialogs can be defined in this manner:
 
 ![image](https://github.com/user-attachments/assets/8512a5fd-43a0-4970-a57f-7ba7c86257ee)
 
-
+...plus many more examples to be added
 
