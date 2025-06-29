@@ -20,6 +20,8 @@ For an ontology we can define an entity in this form:
 
 ![image](https://github.com/user-attachments/assets/a204ed5d-2603-4aa8-adda-bb6b2dcd71f2)
 
+We can add more columns to define additional properties of the attributes of the entity.
+
 An association between two entities can be represented in the following manner;
 
 ![image](https://github.com/user-attachments/assets/120e7a96-b120-4c40-9bcd-ce71b5912db6)
