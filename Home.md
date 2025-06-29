@@ -15,3 +15,12 @@ We can add a title to the table which specifies its type and its name:
 In particular for a decision table we can further divide the table into conditions (purple) and actions (green)
 
 ![image](https://github.com/user-attachments/assets/b5776ba3-4288-48e7-b40b-1f7cf40e4fc6)
+
+For an ontology we can define an entity in this form:
+
+![image](https://github.com/user-attachments/assets/a204ed5d-2603-4aa8-adda-bb6b2dcd71f2)
+
+An association between two entities can be represented in the following manner;
+
+![image](https://github.com/user-attachments/assets/120e7a96-b120-4c40-9bcd-ce71b5912db6)
+
