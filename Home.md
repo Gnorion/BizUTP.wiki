@@ -1,4 +1,4 @@
-Welcome to the BizUTP wiki!
+Welcome to the BizUTP wiki!  [[What is UTP]]
 
 This wiki describes the Universal Table Paradigm which seeks to represent everything in a consistent table format.
 
