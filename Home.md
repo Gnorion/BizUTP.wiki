@@ -1,4 +1,6 @@
-Welcome to the BizUTP wiki!  [[What is UTP]]      [[Target Audience]]
+Welcome to the BizUTP wiki!  
+* [[What is UTP]] 
+* [[Target Audience]]
 
 This wiki describes the Universal Table Paradigm which seeks to represent everything in a consistent table format.
 
