@@ -1,4 +1,4 @@
-# UTP as a Relationship
+# UTP as a Relationship (abandoned approach)
 Any arbitrary UTP U may be considered to be a relationship between one set of objects and another.
 
 It always has three parts: 
